@@ -1,0 +1,23 @@
+{
+  "name": "raesyacode",
+  "version": "1.0.0",
+  "description": "Your WhatsApp Bot, Without Coding.",
+  "license": "MIT",
+  "author": "RaesyaStudio",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "start": "node scripts/run.js",
+    "dev": "node scripts/dev.js",
+    "test": "node --test --no-warnings \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "adm-zip": "^0.5.16",
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "pino": "^9.5.0",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  }
+}

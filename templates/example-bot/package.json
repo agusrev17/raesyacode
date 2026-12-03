@@ -1,0 +1,7 @@
+{
+  "name": "contoh-bot",
+  "version": "1.0.0",
+  "description": "Project contoh untuk mencoba fitur Upload Bot di RaesyaCode (tanpa dependency).",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" }
+}
