@@ -11,7 +11,7 @@ node -v        # harus v22.13 atau lebih baru
 Jika `node -v` di bawah 22.13, jalankan `pkg install nodejs` (versi terbaru) lalu cek lagi.
 
 ```bash
-git clone https://github.com/USERNAME/raesyacode.git
+git clone https://github.com/agusrev17/raesyacode.git
 cd raesyacode
 npm install
 npm run setup     # install & build dashboard, bisa 3-10 menit di HP

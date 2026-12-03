@@ -5,7 +5,7 @@
 
 ```powershell
 node -v      # harus v22.13+
-git clone https://github.com/USERNAME/raesyacode.git
+git clone https://github.com/agusrev17/raesyacode.git
 cd raesyacode
 npm install
 npm run setup

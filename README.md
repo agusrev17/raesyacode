@@ -22,7 +22,7 @@ RaesyaCode adalah platform open-source untuk membuat, mengelola, dan menjalankan
 Butuh **Node.js 22.13+** dan **git**.
 
 ```bash
-git clone https://github.com/USERNAME/raesyacode.git
+git clone https://github.com/agusrev17/raesyacode.git
 cd raesyacode
 npm install
 npm run setup
